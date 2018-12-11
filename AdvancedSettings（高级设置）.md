@@ -1,5 +1,7 @@
 你好！
 
+![AdvancedSettings](https://raw.githubusercontent.com/ludoux/LrcHelper/master/Pic/AdvancedSettings.png)
+
 ## 简要介绍
 
 AdvancedSettings（高级设置）的目的是使生成的`.lrc`歌词文件更加个性化以及易于使用。
