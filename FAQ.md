@@ -1,10 +1,12 @@
 ### I cann't understand Chinese
 
-I "may" update some English version docs in the future.
+This wiki is quite simple, so you can try to use machine translation, which should not cause any serious errors.
+
+[translate.google.com](https://translate.google.com/)
 
 ----
 
-### 怎么用`AdvancedSettings（高级设置）`啊~
+### 怎么用 `高级设置` 啊~
 
 去 [这个 wiki 页面](https://github.com/Ludoux/LrcHelper/wiki/AdvancedSettings%EF%BC%88%E9%AB%98%E7%BA%A7%E8%AE%BE%E7%BD%AE%EF%BC%89) 看看？
 
@@ -18,4 +20,4 @@ I "may" update some English version docs in the future.
 
 ### WTF？我几十分钟就能写出更好的玩意
 
-你可以 pull requests 来帮助我使这个软件变得更好，或者，自己开发一个更好的。
+你可以提交 Pull Requests 来帮助我使这个项目变得更好。当然，你也可以自己开发一个更好的。
