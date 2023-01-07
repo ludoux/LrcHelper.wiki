@@ -8,7 +8,7 @@ This wiki is quite simple, so you can try to use machine translation, which shou
 
 ### 怎么用 `高级设置` 啊~
 
-去 [这个 wiki 页面](https://github.com/Ludoux/LrcHelper/wiki/AdvancedSettings%EF%BC%88%E9%AB%98%E7%BA%A7%E8%AE%BE%E7%BD%AE%EF%BC%89) 看看？
+去 [这个 wiki 页面](https://github.com/ludoux/LrcHelper/wiki/%E9%AB%98%E7%BA%A7%E8%AE%BE%E7%BD%AE) 看看？
 
 ----
 
